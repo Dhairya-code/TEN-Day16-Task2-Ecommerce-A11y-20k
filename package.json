@@ -1,0 +1,10 @@
+{
+  "name": "day16-task2-ecommerce-a11y-20k",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Day 16 Task 2: Web Accessibility a11y Audit for E-commerce Product Catalogue (20,000 records)",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}

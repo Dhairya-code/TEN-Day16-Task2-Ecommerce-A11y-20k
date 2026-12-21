@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaCart Accessible — 20,000-SKU a11y Catalogue</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>NovaCart Accessible 20K</h1>
+        <p class="subtitle">WCAG AA contrast, ARIA labels &amp; keyboard-navigable tabs across 20,000 records</p>
+      </div>
+      <span id="perf-badge" class="badge" aria-live="polite">20,000 SKUs Ready</span>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <div class="tablist" role="tablist" aria-label="Product categories">
+      <button role="tab" aria-selected="true" tabindex="0" class="tab-btn active" data-cat="All">All</button>
+      <button role="tab" aria-selected="false" tabindex="-1" class="tab-btn" data-cat="Electronics">Electronics</button>
+      <button role="tab" aria-selected="false" tabindex="-1" class="tab-btn" data-cat="Apparel">Apparel</button>
+      <button role="tab" aria-selected="false" tabindex="-1" class="tab-btn" data-cat="Home">Home</button>
+      <button role="tab" aria-selected="false" tabindex="-1" class="tab-btn" data-cat="Fitness">Fitness</button>
+    </div>
+
+    <p id="status-line" class="status-line" role="status" aria-live="polite">Loading 20,000 records...</p>
+    <section id="product-grid" class="product-grid" aria-label="Accessible product list"></section>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

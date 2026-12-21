@@ -1,0 +1,7 @@
+{
+  "storeName": "NovaCart Accessible 20K",
+  "port": 3020,
+  "totalRecords": 20000,
+  "pageSize": 24,
+  "minContrastRatio": 4.5
+}
